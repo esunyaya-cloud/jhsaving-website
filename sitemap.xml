@@ -70,7 +70,7 @@
   </url>
   <url>
     <loc>https://www.jhsaving.com/blog</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jhsaving.com/blog"/>
@@ -89,6 +89,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jhsaving.com/blog/custom-fabric-storage-bins-options"/>
+  </url>
+
+  <url>
+    <loc>https://www.jhsaving.com/blog/how-to-choose-nonwoven-storage-boxes-closet-organization</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jhsaving.com/blog/how-to-choose-nonwoven-storage-boxes-closet-organization"/>
   </url>
 
   <url>
